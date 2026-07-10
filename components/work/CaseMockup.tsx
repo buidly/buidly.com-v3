@@ -313,8 +313,8 @@ function MobileMock({ accent }: { accent: string }) {
     <div style={{ display: "flex", gap: 20, alignItems: "center", justifyContent: "center" }}>
       <div
         style={{
-          width: 240,
-          height: 480,
+          width: "min(240px, 100%)",
+          aspectRatio: "1 / 2",
           background: "#000",
           borderRadius: 38,
           padding: 6,

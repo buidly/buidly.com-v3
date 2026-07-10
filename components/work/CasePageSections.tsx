@@ -23,8 +23,8 @@ export function CaseHero({ cs }: { cs: CaseStudy }) {
         </h1>
         <p style={{ fontSize: 21, lineHeight: 1.5, color: "rgba(255,255,255,.75)", maxWidth: 640, marginBottom: 36 }}>{cs.tagline}</p>
         <div style={{ display: "flex", gap: 10, flexWrap: "wrap", marginBottom: 20 }}>
-          {[...cs.sector, ...cs.stack].map((t) => (
-            <span key={t} className="chip on-dark" style={{ gap: 0 }}>
+          {[...cs.sector, ...cs.stack].map((t, i) => (
+            <span key={`${t}-${i}`} className="chip on-dark" style={{ gap: 0 }}>
               {t}
             </span>
           ))}
