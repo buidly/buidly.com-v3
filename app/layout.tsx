@@ -24,9 +24,25 @@ const instrumentSerif = Instrument_Serif({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://buidly.com"),
   title: "Buidly — Your next app, built to last, shipped in weeks.",
   description:
     "Senior engineering studio. Web, mobile, SaaS, AI, Web3. 25+ products shipped, $100M+ in critical infrastructure, zero security incidents.",
+  openGraph: {
+    title: "Buidly — Built to last. Shipped in weeks.",
+    description:
+      "Senior engineering studio. 25+ products shipped, $100M+ in critical infrastructure, zero security incidents.",
+    url: "https://buidly.com",
+    siteName: "Buidly",
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Buidly — Built to last. Shipped in weeks.",
+    description:
+      "Senior engineering studio. 25+ products shipped, $100M+ in critical infrastructure, zero security incidents.",
+  },
 };
 
 const DEFAULT_ACCENT = "#0b80ef";
