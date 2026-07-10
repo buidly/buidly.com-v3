@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { CASE_STUDIES } from "@/content/work";
+import { SERVICE_LANDINGS } from "@/content/services";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
@@ -20,6 +21,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(),
       changeFrequency: "monthly" as const,
       priority: 0.7,
+    })),
+    ...SERVICE_LANDINGS.map((s) => ({
+      url: `https://buidly.com/${s.slug}`,
+      lastModified: new Date(),
+      changeFrequency: "monthly" as const,
+      priority: 0.9,
     })),
   ];
 }
