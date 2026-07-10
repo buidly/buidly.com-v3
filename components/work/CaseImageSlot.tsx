@@ -22,7 +22,9 @@ export default function CaseImageSlot({ image, accent }: { image: CaseImage; acc
       }}
     >
       {image.src ? (
-        <Image src={image.src} alt={image.alt} fill style={{ objectFit: "cover" }} sizes="(max-width: 960px) 100vw, 1280px" />
+        <div className="parallax parallax-img" style={{ position: "absolute", inset: 0 }}>
+          <Image src={image.src} alt={image.alt} fill style={{ objectFit: "cover" }} sizes="(max-width: 960px) 100vw, 1280px" />
+        </div>
       ) : (
         <div aria-hidden="true" style={{ display: "contents" }}>
           <div
@@ -35,7 +37,9 @@ export default function CaseImageSlot({ image, accent }: { image: CaseImage; acc
               backgroundSize: "32px 32px",
             }}
           />
-          <CaseMockup type={image.mockFallback} accent={accent} />
+          <div className="parallax" style={{ position: "relative", width: "100%", display: "flex", alignItems: "center", justifyContent: "center" }}>
+            <CaseMockup type={image.mockFallback} accent={accent} />
+          </div>
         </div>
       )}
     </div>
