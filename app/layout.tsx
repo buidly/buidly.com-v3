@@ -45,6 +45,22 @@ export const metadata: Metadata = {
   },
 };
 
+const orgJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "Buidly",
+  url: "https://buidly.com",
+  logo: "https://buidly.com/assets/logos/buidly_mark.svg",
+  description:
+    "Senior engineering studio building web, mobile, SaaS, AI, and Web3 products. 25+ products shipped since 2020.",
+  foundingDate: "2020",
+  email: "hello@buidly.com",
+  address: [
+    { "@type": "PostalAddress", addressLocality: "Bucharest", addressCountry: "RO" },
+    { "@type": "PostalAddress", addressLocality: "Lisbon", addressCountry: "PT" },
+  ],
+};
+
 const DEFAULT_ACCENT = "#0b80ef";
 const DEFAULT_DENSITY = "default";
 const DEFAULT_PATTERN = "on";
@@ -61,6 +77,10 @@ export default function RootLayout({
       style={{ ["--accent" as string]: DEFAULT_ACCENT }}
     >
       <body data-density={DEFAULT_DENSITY} data-pattern={DEFAULT_PATTERN}>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
+        />
         {/* Expose tweak defaults for the Tweaks panel (no DOM mutation here — avoids hydration mismatch) */}
         <Script id="tweak-defaults" strategy="beforeInteractive">
           {`window.__TWEAK_DEFAULTS = { accent: 'blue', density: 'default', pattern: true };`}
