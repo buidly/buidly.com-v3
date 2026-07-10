@@ -61,7 +61,7 @@ export default function ServiceLanding({ service }: { service: ServiceLandingCon
         {/* 2 · What you get */}
         <section className="section-sm" style={{ background: "#fff" }}>
           <div className="wrap-wide">
-            <div className="eyebrow" style={{ marginBottom: 20 }}>What you get</div>
+            <h2 className="eyebrow" style={{ margin: "0 0 20px" }}>What you get</h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: 20 }}>
               {service.deliverables.map((d) => (
                 <div key={d.title} style={{ border: "1px solid var(--border)", borderRadius: "var(--radius-card)", padding: "24px 24px 28px", background: "var(--bg-tint)" }}>
@@ -77,7 +77,7 @@ export default function ServiceLanding({ service }: { service: ServiceLandingCon
         {(cs || service.proofStat || service.quote) && (
           <section className="section-sm" style={{ background: "var(--bg-tint)", borderTop: "1px solid var(--border)", borderBottom: "1px solid var(--border)" }}>
             <div className="wrap-wide">
-              <div className="eyebrow" style={{ marginBottom: 20 }}>Proof</div>
+              <h2 className="eyebrow" style={{ margin: "0 0 20px" }}>Proof</h2>
               <div style={{ display: "grid", gridTemplateColumns: cs ? "1.2fr 1fr" : "1fr", gap: 40, alignItems: "center" }} className={cs ? "case-story-grid" : undefined}>
                 {cs && (
                   <Link href={`/work/${cs.slug}`} aria-label={`${cs.title} — ${cs.client} case study`} style={{ display: "block", background: "#fff", border: "1px solid var(--border)", borderRadius: "var(--radius-card)", overflow: "hidden" }}>
@@ -125,7 +125,7 @@ export default function ServiceLanding({ service }: { service: ServiceLandingCon
         {/* 4 · Process strip */}
         <section className="section-sm" style={{ background: "#fff" }}>
           <div className="wrap-wide">
-            <div className="eyebrow" style={{ marginBottom: 20 }}>How it works</div>
+            <h2 className="eyebrow" style={{ margin: "0 0 20px" }}>How it works</h2>
             <div className="process-grid" style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 24 }}>
               {PROCESS_STEPS.map((p) => (
                 <div key={p.n} style={{ borderTop: "2px solid var(--border-strong)", paddingTop: 16 }}>
@@ -141,7 +141,7 @@ export default function ServiceLanding({ service }: { service: ServiceLandingCon
         {/* 5 · FAQ */}
         <section className="section-sm" style={{ background: "var(--bg-tint)", borderTop: "1px solid var(--border)" }}>
           <div className="wrap" style={{ maxWidth: 860 }}>
-            <div className="eyebrow" style={{ marginBottom: 20 }}>Questions</div>
+            <h2 className="eyebrow" style={{ margin: "0 0 20px" }}>Questions</h2>
             {service.faq.map((f) => (
               <details key={f.q} style={{ borderBottom: "1px solid var(--border)", padding: "18px 0" }}>
                 <summary style={{ fontSize: 16.5, fontWeight: 600, color: "var(--ink)", cursor: "pointer", listStylePosition: "outside" }}>
