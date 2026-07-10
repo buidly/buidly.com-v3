@@ -81,6 +81,8 @@ export default function TrustBar() {
               {[...logos, ...logos].map((l, idx) => (
                 <div
                   key={idx}
+                  // second copy of the list exists only for the CSS marquee loop
+                  aria-hidden={idx >= logos.length || undefined}
                   style={{
                     padding: "0 28px",
                     flexShrink: 0,
