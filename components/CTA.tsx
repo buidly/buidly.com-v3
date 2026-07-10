@@ -1,6 +1,7 @@
 "use client";
 
 import Cal from "@calcom/embed-react";
+import Link from "next/link";
 import BuidlyMark from "./BuidlyMark";
 
 // Cal.com handle for the discovery-call event. Update if the team uses a
@@ -362,14 +363,20 @@ export function Footer() {
               <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
                 {col.items.map((x) => (
                   <li key={x.label} style={{ marginBottom: 10 }}>
-                    <a
-                      href={x.href}
-                      target={x.external ? "_blank" : undefined}
-                      rel={x.external ? "noopener noreferrer" : undefined}
-                      style={{ fontSize: 13.5, color: "rgba(255,255,255,.7)" }}
-                    >
-                      {x.label}
-                    </a>
+                    {x.href.startsWith("/") && !x.external ? (
+                      <Link href={x.href} style={{ fontSize: 13.5, color: "rgba(255,255,255,.7)" }}>
+                        {x.label}
+                      </Link>
+                    ) : (
+                      <a
+                        href={x.href}
+                        target={x.external ? "_blank" : undefined}
+                        rel={x.external ? "noopener noreferrer" : undefined}
+                        style={{ fontSize: 13.5, color: "rgba(255,255,255,.7)" }}
+                      >
+                        {x.label}
+                      </a>
+                    )}
                   </li>
                 ))}
               </ul>
