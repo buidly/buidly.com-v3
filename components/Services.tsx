@@ -91,10 +91,12 @@ export default function Services() {
             alignItems: "start",
           }}
         >
-          <div style={{ position: "sticky", top: 120 }}>
+          <div role="tablist" aria-label="Services" style={{ position: "sticky", top: 120 }}>
             {SERVICES.map((svc, idx) => (
               <button
                 key={svc.id}
+                role="tab"
+                aria-selected={active === idx}
                 onClick={() => setActive(idx)}
                 onMouseEnter={() => setActive(idx)}
                 style={{
@@ -175,7 +177,7 @@ export default function Services() {
             ))}
           </div>
 
-          <div style={{ position: "sticky", top: 120 }}>
+          <div role="tabpanel" style={{ position: "sticky", top: 120 }}>
             <div
               style={{
                 background: "var(--bg-tint)",

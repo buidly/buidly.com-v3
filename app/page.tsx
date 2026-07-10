@@ -12,15 +12,20 @@ import Tweaks from "@/components/Tweaks";
 export default function Page() {
   return (
     <>
+      <a href="#main" className="skip-link">
+        Skip to content
+      </a>
       <Navbar />
-      <Hero />
-      <TrustBar />
-      <Services />
-      <Pillars />
-      <Process />
-      <CaseStudies />
-      <Testimonials />
-      <CTA />
+      <main id="main">
+        <Hero />
+        <TrustBar />
+        <Services />
+        <Pillars />
+        <Process />
+        <CaseStudies />
+        <Testimonials />
+        <CTA />
+      </main>
       <Footer />
       <Tweaks />
     </>
