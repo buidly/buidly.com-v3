@@ -10,7 +10,7 @@ export const claynosaurz: CaseStudy = {
   summary:
     "High-traffic minting infrastructure for the Popkins drop — 180k concurrent users, 99.98% uptime, every mint settled and every NFT delivered.",
   sector: ["Web3", "Consumer", "NFT"],
-  stack: ["Solana", "TypeScript", "Redis", "PostgreSQL"],
+  stack: ["TypeScript", "Redis", "PostgreSQL"],
   timeline: "Zero-failure launch at peak load",
   metrics: [
     { value: "180k", label: "concurrent users" },

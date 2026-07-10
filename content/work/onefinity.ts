@@ -10,7 +10,7 @@ export const onefinity: CaseStudy = {
   summary:
     "Custom appchain plus a production bridge to Ethereum, Solana, and MultiversX — audited contracts and monitoring infrastructure securing $100M+ in user assets with zero incidents.",
   sector: ["Web3", "Infrastructure", "DeFi"],
-  stack: ["Rust", "Solidity", "MultiversX", "Ethereum", "Solana"],
+  stack: ["Rust", "Solidity", "Ethereum", "Solana"],
   timeline: "Production bridge, zero-downtime deployment",
   metrics: [
     { value: "$100M+", label: "total value" },

@@ -10,7 +10,7 @@ export const surflux: CaseStudy = {
   summary:
     "Real-time data infrastructure powering Sui's developer ecosystem — built from zero in 11 weeks, now in production across 12+ major dApps.",
   sector: ["Web3", "Infrastructure", "Developer tooling"],
-  stack: ["Rust", "gRPC", "PostgreSQL", "Sui"],
+  stack: ["Rust", "gRPC", "PostgreSQL"],
   timeline: "11 weeks to production",
   metrics: [
     { value: "11", label: "weeks to prod" },
