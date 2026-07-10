@@ -1,5 +1,7 @@
 import Link from "next/link";
 import CaseMockup from "./work/CaseMockup";
+import CountUp from "@/components/motion/CountUp";
+import Reveal from "@/components/motion/Reveal";
 
 type Metric = { v: string; u: string };
 type CaseData = {
@@ -83,17 +85,19 @@ export default function CaseStudies() {
     >
       <div className="wrap-wide">
         <div className="section-head">
-          <div>
+          <Reveal>
             <div className="eyebrow" style={{ marginBottom: 20 }}>Selected work · 2024–2025</div>
             <h2 className="display">
               Production code.
               <br />
               Real <span className="italic" style={{ color: "var(--accent)" }}>outcomes.</span>
             </h2>
-          </div>
-          <p className="lead">
-            Three representative projects. The rest — and the ones under NDA — live in our portfolio. Every case study links to a longer write-up.
-          </p>
+          </Reveal>
+          <Reveal delay={100}>
+            <p className="lead">
+              Three representative projects. The rest — and the ones under NDA — live in our portfolio. Every case study links to a longer write-up.
+            </p>
+          </Reveal>
         </div>
       </div>
 
@@ -221,7 +225,7 @@ function CaseStudyCard({ data, flip }: { data: CaseData; flip: boolean }) {
                       fontFeatureSettings: '"tnum"',
                     }}
                   >
-                    {m.v}
+                    <CountUp value={m.v} />
                   </div>
                   <div
                     className="mono"

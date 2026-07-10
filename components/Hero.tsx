@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import CountUp from "@/components/motion/CountUp";
 
 const ROTATOR = [
   { word: "app", tag: "iOS · Android · Web" },
@@ -193,7 +194,7 @@ export default function Hero() {
                       fontFeatureSettings: '"tnum"',
                     }}
                   >
-                    {s.num}
+                    <CountUp value={s.num} />
                   </div>
                   <div style={{ fontSize: 13, color: "rgba(255,255,255,.85)", fontWeight: 500 }}>
                     {s.label}

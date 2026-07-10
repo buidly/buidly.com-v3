@@ -1,5 +1,8 @@
 "use client";
 
+import CountUp from "@/components/motion/CountUp";
+import Reveal from "@/components/motion/Reveal";
+
 export default function Pillars() {
   const pillars = [
     {
@@ -47,17 +50,19 @@ export default function Pillars() {
     >
       <div className="wrap-wide">
         <div className="section-head">
-          <div>
+          <Reveal>
             <div className="eyebrow" style={{ marginBottom: 20 }}>What the client gets</div>
             <h2 className="display">
               Three things you won&apos;t
               <br />
               get <span className="italic" style={{ color: "var(--accent)" }}>anywhere else.</span>
             </h2>
-          </div>
-          <p className="lead">
-            Most studios trade off between quality, speed, and cost. Our delivery model — senior-only, AI-augmented, outcome-priced — removes the trade.
-          </p>
+          </Reveal>
+          <Reveal delay={100}>
+            <p className="lead">
+              Most studios trade off between quality, speed, and cost. Our delivery model — senior-only, AI-augmented, outcome-priced — removes the trade.
+            </p>
+          </Reveal>
         </div>
 
         <div
@@ -143,7 +148,7 @@ export default function Pillars() {
                   fontFeatureSettings: '"tnum"',
                 }}
               >
-                {p.stat.value}
+                <CountUp value={p.stat.value} />
               </div>
               <div
                 className="mono"

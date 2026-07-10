@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Reveal from "@/components/motion/Reveal";
 
 type Service = {
   id: string;
@@ -92,7 +93,7 @@ export default function Services() {
     <section id="services" className="section" style={{ background: "#fff", position: "relative" }}>
       <div className="wrap-wide">
         <div className="section-head">
-          <div>
+          <Reveal>
             <div className="eyebrow" style={{ marginBottom: 20 }}>What the client needs</div>
             <h2 className="display">
               Tell us your{" "}
@@ -100,10 +101,12 @@ export default function Services() {
               <br />
               We&apos;ll tell you the <span className="italic">fix.</span>
             </h2>
-          </div>
-          <p className="lead">
-            Every engagement starts here. Pick the scenario closest to yours — we&apos;ll show you the shape of the work, the stack, and what it costs.
-          </p>
+          </Reveal>
+          <Reveal delay={100}>
+            <p className="lead">
+              Every engagement starts here. Pick the scenario closest to yours — we&apos;ll show you the shape of the work, the stack, and what it costs.
+            </p>
+          </Reveal>
         </div>
 
         <div

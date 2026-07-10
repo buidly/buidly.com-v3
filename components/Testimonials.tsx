@@ -1,5 +1,7 @@
 "use client";
 
+import Reveal from "@/components/motion/Reveal";
+
 export default function Testimonials() {
   const hero = {
     name: "Beniamin Mincu",
@@ -57,17 +59,19 @@ export default function Testimonials() {
     >
       <div className="wrap-wide">
         <div className="section-head">
-          <div>
+          <Reveal>
             <div className="eyebrow" style={{ marginBottom: 20 }}>Words from the people who&apos;d know</div>
             <h2 className="display">
               Co-founders of
               <br />
               <span className="italic" style={{ color: "var(--accent)" }}>billion-dollar</span> protocols.
             </h2>
-          </div>
-          <p className="lead">
-            When the people who built Sui and MultiversX from zero say they trust us, we take it seriously. Here&apos;s what some of them said.
-          </p>
+          </Reveal>
+          <Reveal delay={100}>
+            <p className="lead">
+              When the people who built Sui and MultiversX from zero say they trust us, we take it seriously. Here&apos;s what some of them said.
+            </p>
+          </Reveal>
         </div>
 
         <figure style={{ margin: 0, padding: 0, position: "relative", marginBottom: 80 }}>

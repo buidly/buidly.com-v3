@@ -1,3 +1,5 @@
+import Reveal from "@/components/motion/Reveal";
+
 export default function Process() {
   const steps = [
     {
@@ -38,17 +40,19 @@ export default function Process() {
     >
       <div className="wrap-wide">
         <div className="section-head">
-          <div>
+          <Reveal>
             <div className="eyebrow" style={{ marginBottom: 20 }}>How we work together</div>
             <h2 className="display">
               Four stages.
               <br />
               No <span className="italic" style={{ color: "var(--accent)" }}>surprises.</span>
             </h2>
-          </div>
-          <p className="lead">
-            We lock the scope, timeline, and price before we start. Every week, you get a working build — not a status update.
-          </p>
+          </Reveal>
+          <Reveal delay={100}>
+            <p className="lead">
+              We lock the scope, timeline, and price before we start. Every week, you get a working build — not a status update.
+            </p>
+          </Reveal>
         </div>
 
         <div style={{ position: "relative" }}>
