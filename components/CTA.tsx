@@ -3,10 +3,7 @@
 import Cal from "@calcom/embed-react";
 import Link from "next/link";
 import BuidlyMark from "./BuidlyMark";
-
-// Cal.com handle for the discovery-call event. Update if the team uses a
-// different handle or a per-event link (e.g. "buidly/intro").
-const CAL_LINK = "buidly";
+import { CAL_LINK } from "@/content/site";
 
 export function CTA() {
   return (
