@@ -217,7 +217,15 @@ body[data-density="spacious"] { --density: 1.15; }
   .trust-grid { grid-template-columns: 1fr !important; }
   .nav-links { display: none !important; }
   .hero-quote-grid { grid-template-columns: 1fr !important; gap: 20px !important; }
+  .case-story-grid { grid-template-columns: 1fr !important; gap: 28px !important; }
+  .case-story-grid > div { order: initial !important; }
 }
 @media (max-width: 560px) {
   .process-grid { grid-template-columns: 1fr !important; }
+}
+
+/* Case-study image slots: in narrow slots, hide the mock's side widgets so the phone frame fits */
+.case-image-slot { container-type: inline-size; }
+@container (max-width: 540px) {
+  .mobile-widgets { display: none !important; }
 }
