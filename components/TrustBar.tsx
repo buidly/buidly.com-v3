@@ -6,6 +6,7 @@ export default function TrustBar() {
   //   { name: "Claynosaurz",  src: "/assets/partners/claynosaurz.svg" }
   //   { name: "Gameloft",     src: "/assets/partners/gameloft.svg" }
   //   { name: "Boogas",       src: "/assets/partners/boogas.svg" }
+  //   { name: "Midas",        src: "/assets/partners/midas.svg" }  — file exists but is corrupted (empty <image> ref); needs re-export from design source
   const logos = [
     { name: "MultiversX", src: "/assets/partners/mmvx.svg" },
     { name: "xPortal", src: "/assets/partners/xportal.svg" },
@@ -14,7 +15,6 @@ export default function TrustBar() {
     { name: "Umbrella", src: "/assets/partners/umbrella.svg" },
     { name: "OneDex", src: "/assets/partners/onedex.svg" },
     { name: "xExchange", src: "/assets/partners/xexchange.svg" },
-    { name: "Midas", src: "/assets/partners/midas.svg" },
   ];
 
   return (
