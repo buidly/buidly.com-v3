@@ -1,6 +1,11 @@
 "use client";
 
+import Cal from "@calcom/embed-react";
 import BuidlyMark from "./BuidlyMark";
+
+// Cal.com handle for the discovery-call event. Update if the team uses a
+// different handle or a per-event link (e.g. "buidly/intro").
+const CAL_LINK = "buidly";
 
 export function CTA() {
   return (
@@ -51,7 +56,7 @@ export function CTA() {
           <div>
             <div className="chip on-dark" style={{ marginBottom: 28 }}>
               <span className="dot" />
-              1 Q2 slot remaining · replies within 24h
+              Replies within 24 hours
             </div>
 
             <h2 className="display" style={{ color: "#fff", marginTop: 0, marginBottom: 28 }}>
@@ -73,7 +78,12 @@ export function CTA() {
             </p>
 
             <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginBottom: 56 }}>
-              <a href="#" className="btn btn-dark">
+              <a
+                href={`https://cal.com/${CAL_LINK}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-dark"
+              >
                 Book a free 30-min call
                 <svg
                   className="arrow"
@@ -153,7 +163,7 @@ export function CTA() {
                 className="mono"
                 style={{ fontSize: 10, color: "rgba(255,255,255,.5)", letterSpacing: ".15em" }}
               >
-                NEXT AVAILABLE
+                BOOK A DISCOVERY CALL
               </div>
               <span
                 style={{
@@ -174,93 +184,25 @@ export function CTA() {
                     boxShadow: "0 0 0 3px rgba(23,178,106,.2)",
                   }}
                 />
-                3 slots this week
+                Live availability
               </span>
             </div>
 
-            {[
-              { day: "TUE", date: "22", month: "Apr", time: "14:00 — 14:30 CEST", open: true },
-              { day: "WED", date: "23", month: "Apr", time: "10:30 — 11:00 CEST", open: true },
-              { day: "THU", date: "24", month: "Apr", time: "16:00 — 16:30 CEST", open: true },
-              { day: "FRI", date: "25", month: "Apr", time: "Fully booked", open: false },
-            ].map((s, i) => (
-              <div
-                key={i}
-                style={{
-                  display: "flex",
-                  alignItems: "center",
-                  gap: 16,
-                  padding: "14px 16px",
-                  background: s.open ? "rgba(255,255,255,.02)" : "transparent",
-                  border: "1px solid rgba(255,255,255,.06)",
-                  borderRadius: 10,
-                  marginBottom: 10,
-                  opacity: s.open ? 1 : 0.4,
-                  cursor: s.open ? "pointer" : "default",
-                  transition: "all .2s",
-                }}
-                onMouseEnter={(e) => {
-                  if (s.open) {
-                    e.currentTarget.style.borderColor = "var(--blue-bright)";
-                    e.currentTarget.style.background = "rgba(77,184,255,.06)";
-                  }
-                }}
-                onMouseLeave={(e) => {
-                  if (s.open) {
-                    e.currentTarget.style.borderColor = "rgba(255,255,255,.06)";
-                    e.currentTarget.style.background = "rgba(255,255,255,.02)";
-                  }
-                }}
-              >
-                <div
-                  style={{
-                    width: 48,
-                    textAlign: "center",
-                    background: s.open ? "rgba(255,255,255,.06)" : "transparent",
-                    border: "1px solid rgba(255,255,255,.08)",
-                    borderRadius: 8,
-                    padding: "6px 0",
-                  }}
-                >
-                  <div
-                    className="mono"
-                    style={{ fontSize: 9, color: "rgba(255,255,255,.5)", letterSpacing: ".1em" }}
-                  >
-                    {s.day}
-                  </div>
-                  <div style={{ fontSize: 18, fontWeight: 700, color: "#fff", lineHeight: 1 }}>
-                    {s.date}
-                  </div>
-                  <div
-                    className="mono"
-                    style={{ fontSize: 9, color: "rgba(255,255,255,.4)", marginTop: 1 }}
-                  >
-                    {s.month}
-                  </div>
-                </div>
-                <div style={{ flex: 1 }}>
-                  <div style={{ fontSize: 13, color: "#fff", fontWeight: 500, marginBottom: 2 }}>
-                    Discovery call
-                  </div>
-                  <div className="mono" style={{ fontSize: 11, color: "rgba(255,255,255,.5)" }}>
-                    {s.time}
-                  </div>
-                </div>
-                {s.open && (
-                  <svg
-                    width="16"
-                    height="16"
-                    viewBox="0 0 16 16"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.5"
-                    style={{ color: "var(--blue-bright)" }}
-                  >
-                    <path d="M3 8h10M9 4l4 4-4 4" />
-                  </svg>
-                )}
-              </div>
-            ))}
+            <div
+              style={{
+                borderRadius: 12,
+                overflow: "hidden",
+                minHeight: 420,
+                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(255,255,255,.06)",
+              }}
+            >
+              <Cal
+                calLink={CAL_LINK}
+                config={{ theme: "dark", layout: "month_view" }}
+                style={{ width: "100%", height: "100%" }}
+              />
+            </div>
 
             <div
               style={{

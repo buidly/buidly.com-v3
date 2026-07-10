@@ -95,7 +95,7 @@ export default function Navbar() {
                 boxShadow: "0 0 0 3px rgba(23,178,106,.25)",
               }}
             />
-            Accepting Q2 slots
+            Accepting new projects
           </span>
           <a
             href="#cta"

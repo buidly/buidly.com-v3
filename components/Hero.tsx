@@ -88,7 +88,7 @@ export default function Hero() {
           <div>
             <div className="chip on-dark" style={{ marginBottom: 32 }}>
               <span className="dot" />
-              3 of 4 Q2 slots filled · 1 remaining
+              Now accepting new projects
             </div>
 
             <h1 className="display" style={{ color: "#fff", marginTop: 0, marginBottom: 28 }}>
