@@ -1,13 +1,19 @@
 import { ImageResponse } from "next/og";
-import { getCaseStudy } from "@/content/work";
+import { notFound } from "next/navigation";
+import { CASE_STUDIES, getCaseStudy } from "@/content/work";
 
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 export const alt = "Buidly case study";
 
+export function generateStaticParams() {
+  return CASE_STUDIES.map((c) => ({ slug: c.slug }));
+}
+
 export default async function OGImage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const cs = getCaseStudy(slug);
+  if (!cs) notFound();
   return new ImageResponse(
     (
       <div

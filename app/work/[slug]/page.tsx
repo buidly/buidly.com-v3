@@ -5,6 +5,8 @@ import { Footer } from "@/components/CTA";
 import { CASE_STUDIES, getCaseStudy } from "@/content/work";
 import { CaseHero, CaseStory, CaseQuoteBand, NextProject } from "@/components/work/CasePageSections";
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return CASE_STUDIES.map((c) => ({ slug: c.slug }));
 }
@@ -17,6 +19,17 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: `${cs.title} — ${cs.client} case study | Buidly`,
     description: cs.summary,
     alternates: { canonical: `https://buidly.com/work/${cs.slug}` },
+    openGraph: {
+      title: `${cs.title} — ${cs.client} case study`,
+      description: cs.summary,
+      url: `https://buidly.com/work/${cs.slug}`,
+      type: "article",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${cs.title} — ${cs.client} case study`,
+      description: cs.summary,
+    },
   };
 }
 
@@ -34,6 +47,7 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
     author: { "@type": "Organization", name: "Buidly", url: "https://buidly.com" },
     publisher: { "@type": "Organization", name: "Buidly", url: "https://buidly.com" },
     mainEntityOfPage: `https://buidly.com/work/${cs.slug}`,
+    image: `https://buidly.com/work/${cs.slug}/opengraph-image`,
   };
   const breadcrumbLd = {
     "@context": "https://schema.org",

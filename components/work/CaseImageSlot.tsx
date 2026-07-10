@@ -24,7 +24,7 @@ export default function CaseImageSlot({ image, accent }: { image: CaseImage; acc
       {image.src ? (
         <Image src={image.src} alt={image.alt} fill style={{ objectFit: "cover" }} sizes="(max-width: 960px) 100vw, 1280px" />
       ) : (
-        <>
+        <div aria-hidden="true" style={{ display: "contents" }}>
           <div
             className="pattern-optional"
             style={{
@@ -36,7 +36,7 @@ export default function CaseImageSlot({ image, accent }: { image: CaseImage; acc
             }}
           />
           <CaseMockup type={image.mockFallback} accent={accent} />
-        </>
+        </div>
       )}
     </div>
   );

@@ -10,6 +10,19 @@ export const metadata: Metadata = {
   description:
     "Production infrastructure for Mysten Labs, OneFinity, and Claynosaurz. Real projects, real metrics, zero security incidents.",
   alternates: { canonical: "https://buidly.com/work" },
+  openGraph: {
+    title: "Work — Buidly case studies",
+    description:
+      "Production infrastructure for Mysten Labs, OneFinity, and Claynosaurz. Real projects, real metrics, zero security incidents.",
+    url: "https://buidly.com/work",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Work — Buidly case studies",
+    description:
+      "Production infrastructure for Mysten Labs, OneFinity, and Claynosaurz. Real projects, real metrics, zero security incidents.",
+  },
 };
 
 export default function WorkIndexPage() {
@@ -41,6 +54,7 @@ export default function WorkIndexPage() {
               <Link
                 key={cs.slug}
                 href={`/work/${cs.slug}`}
+                aria-label={`${cs.title} — ${cs.client} case study`}
                 style={{ background: "#fff", border: "1px solid var(--border)", borderRadius: "var(--radius-card)", overflow: "hidden", display: "flex", flexDirection: "column" }}
               >
                 <CaseImageSlot image={cs.heroImage} accent={cs.accent} />
