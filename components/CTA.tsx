@@ -138,6 +138,15 @@ export function CTA() {
                 </div>
               ))}
             </div>
+
+            <blockquote style={{ margin: "28px 0 0", maxWidth: 520 }}>
+              <p style={{ fontSize: 15, lineHeight: 1.5, color: "rgba(255,255,255,.75)", margin: "0 0 6px", fontStyle: "italic" }}>
+                &ldquo;Buidly is the kind of best-kept-secret team I want all to myself.&rdquo;
+              </p>
+              <cite className="mono" style={{ fontSize: 11, color: "rgba(255,255,255,.45)", fontStyle: "normal", letterSpacing: ".04em" }}>
+                Nypam · Head of Product, Claynosaurz
+              </cite>
+            </blockquote>
           </div>
 
           <div
@@ -261,9 +270,10 @@ export function Footer() {
     {
       h: "Work",
       items: [
-        { label: "Surflux", href: "#work" },
-        { label: "OneFinity", href: "#work" },
-        { label: "Claynosaurz", href: "#work" },
+        { label: "Surflux", href: "/work/surflux" },
+        { label: "OneFinity", href: "/work/onefinity" },
+        { label: "Claynosaurz", href: "/work/claynosaurz" },
+        { label: "All projects", href: "/work" },
       ],
     },
     {

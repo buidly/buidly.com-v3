@@ -2,7 +2,20 @@
 
 import { useState } from "react";
 
-const SERVICES = [
+type Service = {
+  id: string;
+  num: string;
+  problem: string;
+  solution: string;
+  desc: string;
+  tags: string[];
+  stat: { num: string; unit: string };
+  budget: string;
+  example: string;
+  quote?: { text: string; by: string };
+};
+
+const SERVICES: Service[] = [
   {
     id: "mvp",
     num: "01",
@@ -13,6 +26,7 @@ const SERVICES = [
     stat: { num: "4-8", unit: "weeks" },
     budget: "€5–12K",
     example: "Burnify — shipped to production in 6 weeks",
+    quote: { text: "The perfect Web3 partner, delivering beyond our expectations.", by: "Petru · Burnify" },
   },
   {
     id: "custom",
@@ -24,6 +38,7 @@ const SERVICES = [
     stat: { num: "25+", unit: "shipped" },
     budget: "€12–35K",
     example: "Materia Prima — board game + companion app",
+    quote: { text: "Working with Buidly has been a game-changer for Materia Prima.", by: "Florian Pfab · Materia Prima" },
   },
   {
     id: "saas",
@@ -35,6 +50,7 @@ const SERVICES = [
     stat: { num: "99.98%", unit: "uptime avg" },
     budget: "€35–120K",
     example: "Surflux — data layer powering Sui dev ecosystem",
+    quote: { text: "If you're building on Sui, Buidly is your new best friend.", by: "Adeniyi · Mysten Labs" },
   },
   {
     id: "ai",
@@ -57,6 +73,7 @@ const SERVICES = [
     stat: { num: "$100M+", unit: "assets secured" },
     budget: "€20–200K",
     example: "OneFinity bridge — cross-chain, $100M+ TVL",
+    quote: { text: "One of the most needed infra modules to upgrade the MultiversX ecosystem. Big respect.", by: "Lucian Mincu · Co-Founder, MultiversX" },
   },
 ];
 
@@ -344,6 +361,25 @@ export default function Services() {
                     </div>
                   </div>
                 </div>
+
+                {s.quote && (
+                  <blockquote
+                    style={{
+                      margin: "24px 0 0",
+                      padding: "14px 18px",
+                      borderLeft: "3px solid var(--accent)",
+                      background: "#fff",
+                      borderRadius: "0 8px 8px 0",
+                    }}
+                  >
+                    <p style={{ fontSize: 13.5, lineHeight: 1.5, color: "var(--ink)", margin: "0 0 6px", fontWeight: 500 }}>
+                      &ldquo;{s.quote.text}&rdquo;
+                    </p>
+                    <cite className="mono" style={{ fontSize: 10.5, color: "var(--fg3)", fontStyle: "normal", letterSpacing: ".02em" }}>
+                      {s.quote.by}
+                    </cite>
+                  </blockquote>
+                )}
 
                 <div style={{ marginTop: 28 }}>
                   <a href="#cta" className="btn btn-primary">

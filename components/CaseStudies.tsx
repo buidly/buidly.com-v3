@@ -1,3 +1,4 @@
+import Link from "next/link";
 import CaseMockup from "./work/CaseMockup";
 
 type Metric = { v: string; u: string };
@@ -13,6 +14,7 @@ type CaseData = {
   accent: string;
   quote: string;
   quoteBy: string;
+  slug: string;
 };
 
 const CASES: CaseData[] = [
@@ -32,6 +34,7 @@ const CASES: CaseData[] = [
     accent: "#4da2ff",
     quote: '"Buidly pushing infra forward on Sui where it matters."',
     quoteBy: "George Danezis · Chief Scientist, Mysten Labs",
+    slug: "surflux",
   },
   {
     num: "02",
@@ -49,6 +52,7 @@ const CASES: CaseData[] = [
     accent: "#e8465a",
     quote: '"The kind of infrastructure work most teams can\'t even scope, let alone ship."',
     quoteBy: "Lucian Mincu · Co-Founder, MultiversX",
+    slug: "onefinity",
   },
   {
     num: "03",
@@ -66,6 +70,7 @@ const CASES: CaseData[] = [
     accent: "#14f195",
     quote: '"Buidly is the kind of best-kept-secret team I want all to myself."',
     quoteBy: "Nypam · Head of Product, Claynosaurz",
+    slug: "claynosaurz",
   },
 ];
 
@@ -98,7 +103,14 @@ export default function CaseStudies() {
         ))}
       </div>
 
-      {/* "See all projects" returns in Tier 2 when /work routes exist */}
+      <div className="wrap-wide" style={{ marginTop: 48, textAlign: "center" }}>
+        <Link href="/work" className="btn btn-ghost">
+          See all projects
+          <svg className="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5">
+            <path d="M3 8h10M9 4l4 4-4 4" />
+          </svg>
+        </Link>
+      </div>
     </section>
   );
 }
@@ -260,7 +272,26 @@ function CaseStudyCard({ data, flip }: { data: CaseData; flip: boolean }) {
             </blockquote>
           </div>
 
-          {/* "Read case study" link returns in Tier 2 when /work/[slug] routes exist */}
+          <div style={{ marginTop: 32 }}>
+            <Link
+              href={`/work/${data.slug}`}
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                gap: 10,
+                color: "var(--ink)",
+                fontWeight: 600,
+                fontSize: 14,
+                borderBottom: "1px solid var(--ink)",
+                paddingBottom: 4,
+              }}
+            >
+              Read case study
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5">
+                <path d="M3 8h10M9 4l4 4-4 4" />
+              </svg>
+            </Link>
+          </div>
         </div>
 
         <div
