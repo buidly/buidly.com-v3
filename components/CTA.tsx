@@ -258,11 +258,11 @@ export function Footer() {
     {
       h: "Services",
       items: [
-        { label: "MVP & Launch", href: "/#services" },
-        { label: "Custom Apps", href: "/#services" },
-        { label: "SaaS", href: "/#services" },
-        { label: "AI Integration", href: "/#services" },
-        { label: "Web3", href: "/#services" },
+        { label: "MVP & Launch", href: "/mvp" },
+        { label: "Custom Apps", href: "/apps" },
+        { label: "SaaS", href: "/saas" },
+        { label: "AI Integration", href: "/ai" },
+        { label: "Web3", href: "/web3" },
       ],
     },
     {

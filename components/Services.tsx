@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 
 type Service = {
   id: string;
@@ -13,6 +14,7 @@ type Service = {
   budget: string;
   example: string;
   quote?: { text: string; by: string };
+  landing: string;
 };
 
 const SERVICES: Service[] = [
@@ -27,6 +29,7 @@ const SERVICES: Service[] = [
     budget: "€5–12K",
     example: "Burnify — shipped to production in 6 weeks",
     quote: { text: "The perfect Web3 partner, delivering beyond our expectations.", by: "Petru · Burnify" },
+    landing: "/mvp",
   },
   {
     id: "custom",
@@ -39,6 +42,7 @@ const SERVICES: Service[] = [
     budget: "€12–35K",
     example: "Materia Prima — board game + companion app",
     quote: { text: "Working with Buidly has been a game-changer for Materia Prima.", by: "Florian Pfab · Materia Prima" },
+    landing: "/apps",
   },
   {
     id: "saas",
@@ -51,6 +55,7 @@ const SERVICES: Service[] = [
     budget: "€35–120K",
     example: "Surflux — data layer powering Sui dev ecosystem",
     quote: { text: "If you're building on Sui, Buidly is your new best friend.", by: "Adeniyi · Mysten Labs" },
+    landing: "/saas",
   },
   {
     id: "ai",
@@ -62,6 +67,7 @@ const SERVICES: Service[] = [
     stat: { num: "40%", unit: "time saved" },
     budget: "€8–45K",
     example: "Support agent handling 2k+ tickets/mo for SaaS client",
+    landing: "/ai",
   },
   {
     id: "web3",
@@ -74,6 +80,7 @@ const SERVICES: Service[] = [
     budget: "€20–200K",
     example: "OneFinity bridge — cross-chain, $100M+ TVL",
     quote: { text: "One of the most needed infra modules to upgrade the MultiversX ecosystem. Big respect.", by: "Lucian Mincu · Co-Founder, MultiversX" },
+    landing: "/web3",
   },
 ];
 
@@ -382,7 +389,7 @@ export default function Services() {
                 )}
 
                 <div style={{ marginTop: 28 }}>
-                  <a href="#cta" className="btn btn-primary">
+                  <Link href={s.landing} className="btn btn-primary">
                     Scope this work
                     <svg
                       className="arrow"
@@ -393,7 +400,7 @@ export default function Services() {
                     >
                       <path d="M3 8h10M9 4l4 4-4 4" />
                     </svg>
-                  </a>
+                  </Link>
                 </div>
               </div>
             </div>
