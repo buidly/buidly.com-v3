@@ -261,11 +261,11 @@ export function Footer() {
     {
       h: "Services",
       items: [
-        { label: "MVP & Launch", href: "#services" },
-        { label: "Custom Apps", href: "#services" },
-        { label: "SaaS", href: "#services" },
-        { label: "AI Integration", href: "#services" },
-        { label: "Web3", href: "#services" },
+        { label: "MVP & Launch", href: "/#services" },
+        { label: "Custom Apps", href: "/#services" },
+        { label: "SaaS", href: "/#services" },
+        { label: "AI Integration", href: "/#services" },
+        { label: "Web3", href: "/#services" },
       ],
     },
     {
@@ -280,15 +280,15 @@ export function Footer() {
     {
       h: "Company",
       items: [
-        { label: "Process", href: "#process" },
-        { label: "Testimonials", href: "#testimonials" },
+        { label: "Process", href: "/#process" },
+        { label: "Testimonials", href: "/#testimonials" },
       ],
     },
     {
       h: "Get in touch",
       items: [
         { label: "hello@buidly.com", href: "mailto:hello@buidly.com" },
-        { label: "Book a call", href: "#cta" },
+        { label: "Book a call", href: "/#cta" },
         { label: "LinkedIn", href: "https://www.linkedin.com/company/buidly", external: true },
         { label: "Twitter / X", href: "https://x.com/buidly_", external: true },
       ],

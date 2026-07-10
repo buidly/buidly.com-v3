@@ -295,6 +295,7 @@ function CaseStudyCard({ data, flip }: { data: CaseData; flip: boolean }) {
         </div>
 
         <div
+          aria-hidden="true"
           style={{
             order: flip ? 1 : 2,
             background: `linear-gradient(135deg, ${data.accent}12 0%, ${data.accent}04 100%)`,
