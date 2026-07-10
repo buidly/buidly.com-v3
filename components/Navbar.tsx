@@ -49,7 +49,7 @@ export default function Navbar() {
           className="nav-links"
           style={{ display: "flex", alignItems: "center", gap: 4 }}
         >
-          {["Services", "Work", "Process", "About", "Journal"].map((item) => (
+          {["Services", "Work", "Process", "Testimonials"].map((item) => (
             <a
               key={item}
               href={`#${item.toLowerCase()}`}

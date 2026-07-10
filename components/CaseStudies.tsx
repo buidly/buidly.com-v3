@@ -96,20 +96,7 @@ export default function CaseStudies() {
         ))}
       </div>
 
-      <div className="wrap-wide" style={{ marginTop: 48, textAlign: "center" }}>
-        <a href="#" className="btn btn-ghost">
-          See all 25+ projects
-          <svg
-            className="arrow"
-            viewBox="0 0 16 16"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="1.5"
-          >
-            <path d="M3 8h10M9 4l4 4-4 4" />
-          </svg>
-        </a>
-      </div>
+      {/* "See all projects" returns in Tier 2 when /work routes exist */}
     </section>
   );
 }
@@ -271,33 +258,7 @@ function CaseStudyCard({ data, flip }: { data: CaseData; flip: boolean }) {
             </blockquote>
           </div>
 
-          <div style={{ marginTop: 32 }}>
-            <a
-              href="#"
-              style={{
-                display: "inline-flex",
-                alignItems: "center",
-                gap: 10,
-                color: "var(--ink)",
-                fontWeight: 600,
-                fontSize: 14,
-                borderBottom: "1px solid var(--ink)",
-                paddingBottom: 4,
-              }}
-            >
-              Read case study
-              <svg
-                width="14"
-                height="14"
-                viewBox="0 0 16 16"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.5"
-              >
-                <path d="M3 8h10M9 4l4 4-4 4" />
-              </svg>
-            </a>
-          </div>
+          {/* "Read case study" link returns in Tier 2 when /work/[slug] routes exist */}
         </div>
 
         <div

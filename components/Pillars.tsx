@@ -42,7 +42,6 @@ export default function Pillars() {
 
   return (
     <section
-      id="process"
       className="section"
       style={{ background: "var(--bg-tint)", position: "relative" }}
     >

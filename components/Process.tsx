@@ -32,6 +32,7 @@ export default function Process() {
 
   return (
     <section
+      id="process"
       className="section"
       style={{ background: "#fff", position: "relative", borderTop: "1px solid var(--border)" }}
     >

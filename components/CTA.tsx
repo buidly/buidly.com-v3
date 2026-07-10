@@ -305,11 +305,41 @@ export function CTA() {
 }
 
 export function Footer() {
-  const columns: { h: string; items: string[] }[] = [
-    { h: "Services", items: ["MVP & Launch", "Custom Apps", "SaaS", "AI Integration", "Web3"] },
-    { h: "Work", items: ["Surflux", "OneFinity", "Claynosaurz", "All projects"] },
-    { h: "Company", items: ["About", "Team", "Process", "Pricing", "Journal"] },
-    { h: "Get in touch", items: ["hello@buidly.com", "Book a call", "LinkedIn", "Twitter"] },
+  const columns: { h: string; items: { label: string; href: string; external?: boolean }[] }[] = [
+    {
+      h: "Services",
+      items: [
+        { label: "MVP & Launch", href: "#services" },
+        { label: "Custom Apps", href: "#services" },
+        { label: "SaaS", href: "#services" },
+        { label: "AI Integration", href: "#services" },
+        { label: "Web3", href: "#services" },
+      ],
+    },
+    {
+      h: "Work",
+      items: [
+        { label: "Surflux", href: "#work" },
+        { label: "OneFinity", href: "#work" },
+        { label: "Claynosaurz", href: "#work" },
+      ],
+    },
+    {
+      h: "Company",
+      items: [
+        { label: "Process", href: "#process" },
+        { label: "Testimonials", href: "#testimonials" },
+      ],
+    },
+    {
+      h: "Get in touch",
+      items: [
+        { label: "hello@buidly.com", href: "mailto:hello@buidly.com" },
+        { label: "Book a call", href: "#cta" },
+        { label: "LinkedIn", href: "https://www.linkedin.com/company/buidly", external: true },
+        { label: "Twitter / X", href: "https://x.com/buidly_", external: true },
+      ],
+    },
   ];
 
   return (
@@ -379,9 +409,14 @@ export function Footer() {
               </div>
               <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
                 {col.items.map((x) => (
-                  <li key={x} style={{ marginBottom: 10 }}>
-                    <a href="#" style={{ fontSize: 13.5, color: "rgba(255,255,255,.7)" }}>
-                      {x}
+                  <li key={x.label} style={{ marginBottom: 10 }}>
+                    <a
+                      href={x.href}
+                      target={x.external ? "_blank" : undefined}
+                      rel={x.external ? "noopener noreferrer" : undefined}
+                      style={{ fontSize: 13.5, color: "rgba(255,255,255,.7)" }}
+                    >
+                      {x.label}
                     </a>
                   </li>
                 ))}
@@ -408,9 +443,7 @@ export function Footer() {
             © 2020–2026 BUIDLY SRL · ALL RIGHTS RESERVED
           </div>
           <div style={{ display: "flex", gap: 24, fontSize: 12, color: "rgba(255,255,255,.5)" }}>
-            <a href="#">Privacy</a>
-            <a href="#">Terms</a>
-            <a href="#">Imprint</a>
+            <a href="mailto:hello@buidly.com">hello@buidly.com</a>
           </div>
         </div>
       </div>

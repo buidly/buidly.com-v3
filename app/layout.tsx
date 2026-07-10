@@ -55,6 +55,10 @@ const orgJsonLd = {
     "Senior engineering studio building web, mobile, SaaS, AI, and Web3 products. 25+ products shipped since 2020.",
   foundingDate: "2020",
   email: "hello@buidly.com",
+  sameAs: [
+    "https://www.linkedin.com/company/buidly",
+    "https://x.com/buidly_",
+  ],
   address: [
     { "@type": "PostalAddress", addressLocality: "Bucharest", addressCountry: "RO" },
     { "@type": "PostalAddress", addressLocality: "Lisbon", addressCountry: "PT" },
