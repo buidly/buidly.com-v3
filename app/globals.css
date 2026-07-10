@@ -229,3 +229,47 @@ body[data-density="spacious"] { --density: 1.15; }
 @container (max-width: 540px) {
   .mobile-widgets { display: none !important; }
 }
+
+/* ——— Motion (Tier 3) ——— */
+
+/* Case-hero entrance choreography (on load, not scroll) */
+@keyframes hero-enter {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: none; }
+}
+.hero-stagger > * { animation: hero-enter .7s var(--ease) both; }
+.hero-stagger > *:nth-child(1) { animation-delay: .05s; }
+.hero-stagger > *:nth-child(2) { animation-delay: .13s; }
+.hero-stagger > *:nth-child(3) { animation-delay: .21s; }
+.hero-stagger > *:nth-child(4) { animation-delay: .29s; }
+.hero-stagger > *:nth-child(5) { animation-delay: .37s; }
+.hero-stagger > *:nth-child(6) { animation-delay: .45s; }
+
+/* Card hover lift (used on /work index cards) */
+.hover-lift { transition: transform .3s var(--ease), box-shadow .3s var(--ease); }
+.hover-lift:hover { transform: translateY(-4px); box-shadow: 0 18px 40px -18px rgba(10,41,87,.25); }
+
+/* Next-project arrow nudge */
+.next-link .arrow-char { display: inline-block; transition: transform .25s var(--ease); }
+.next-link:hover .arrow-char { transform: translateX(8px); }
+
+/* Scroll-driven parallax — progressive enhancement */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    @keyframes parallax-drift {
+      from { transform: translateY(18px); }
+      to { transform: translateY(-18px); }
+    }
+    @keyframes parallax-drift-img {
+      from { transform: translateY(14px) scale(1.08); }
+      to { transform: translateY(-14px) scale(1.08); }
+    }
+    .parallax { animation: parallax-drift linear both; animation-timeline: view(); animation-range: entry 0% exit 100%; }
+    .parallax-img { animation-name: parallax-drift-img; }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-stagger > * { animation: none; }
+  .hover-lift, .next-link .arrow-char { transition: none; }
+}
