@@ -31,7 +31,7 @@ export default function Navbar() {
         className="wrap-wide"
         style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}
       >
-        <a href="#top" style={{ display: "flex", alignItems: "center", gap: 10 }}>
+        <a href="/#top" style={{ display: "flex", alignItems: "center", gap: 10 }}>
           <BuidlyMark size={32} dark={scrolled} />
           <span
             style={{
@@ -52,7 +52,7 @@ export default function Navbar() {
           {["Services", "Work", "Process", "Testimonials"].map((item) => (
             <a
               key={item}
-              href={`#${item.toLowerCase()}`}
+              href={`/#${item.toLowerCase()}`}
               style={{
                 padding: "8px 14px",
                 fontSize: 14,
@@ -98,7 +98,7 @@ export default function Navbar() {
             Accepting new projects
           </span>
           <a
-            href="#cta"
+            href="/#cta"
             className="btn"
             style={{
               background: scrolled ? "var(--ink)" : "#fff",
