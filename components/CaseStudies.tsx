@@ -154,7 +154,7 @@ function CaseStudyCard({ data, flip }: { data: CaseData; flip: boolean }) {
                   fontSize: 11,
                   fontWeight: 600,
                   letterSpacing: ".04em",
-                  fontFamily: "JetBrains Mono, monospace",
+                  fontFamily: "var(--font-mono), monospace",
                 }}
               >
                 {data.chain}
@@ -262,7 +262,7 @@ function CaseStudyCard({ data, flip }: { data: CaseData; flip: boolean }) {
                   fontSize: 11.5,
                   color: "var(--fg3)",
                   fontStyle: "normal",
-                  fontFamily: "JetBrains Mono, monospace",
+                  fontFamily: "var(--font-mono), monospace",
                   letterSpacing: ".02em",
                 }}
               >
@@ -454,7 +454,7 @@ function DashboardMock({ accent }: { accent: string }) {
             padding: 10,
             background: "rgba(0,0,0,.3)",
             borderRadius: 6,
-            fontFamily: "JetBrains Mono, monospace",
+            fontFamily: "var(--font-mono), monospace",
             fontSize: 10,
             lineHeight: 1.6,
           }}
@@ -733,7 +733,7 @@ function MobileMock({ accent }: { accent: string }) {
                   borderRadius: 6,
                   fontSize: 10,
                   color: "#fff",
-                  fontFamily: "JetBrains Mono, monospace",
+                  fontFamily: "var(--font-mono), monospace",
                 }}
               >
                 #4821 / 10k
@@ -753,7 +753,7 @@ function MobileMock({ accent }: { accent: string }) {
                   style={{
                     fontSize: 9,
                     opacity: 0.6,
-                    fontFamily: "JetBrains Mono, monospace",
+                    fontFamily: "var(--font-mono), monospace",
                     letterSpacing: ".08em",
                   }}
                 >
@@ -766,7 +766,7 @@ function MobileMock({ accent }: { accent: string }) {
                   style={{
                     fontSize: 9,
                     opacity: 0.6,
-                    fontFamily: "JetBrains Mono, monospace",
+                    fontFamily: "var(--font-mono), monospace",
                     letterSpacing: ".08em",
                   }}
                 >

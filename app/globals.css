@@ -1,5 +1,6 @@
 /* Buidly redesign — editorial + technical */
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap");
+/* Fonts are self-hosted via next/font (see app/layout.tsx) and exposed as
+   --font-inter / --font-mono / --font-serif on <html>. */
 
 :root {
   --ink: #0a2957;
@@ -39,7 +40,7 @@
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; }
 body {
-  font-family: "Inter", system-ui, sans-serif;
+  font-family: var(--font-inter), system-ui, sans-serif;
   color: var(--fg1);
   background: var(--bg);
   -webkit-font-smoothing: antialiased;
@@ -50,8 +51,8 @@ img, svg { display: block; max-width: 100%; }
 a { color: inherit; text-decoration: none; }
 button { font-family: inherit; cursor: pointer; border: 0; background: none; color: inherit; }
 
-.mono { font-family: "JetBrains Mono", ui-monospace, Menlo, monospace; font-feature-settings: "zero","ss01"; }
-.serif { font-family: "Instrument Serif", "Times New Roman", serif; font-style: italic; font-weight: 400; }
+.mono { font-family: var(--font-mono), ui-monospace, Menlo, monospace; font-feature-settings: "zero","ss01"; }
+.serif { font-family: var(--font-serif), "Times New Roman", serif; font-style: italic; font-weight: 400; }
 
 /* ——— Layout primitives ——— */
 .wrap { max-width: 1280px; margin: 0 auto; padding: 0 32px; }
@@ -60,7 +61,7 @@ button { font-family: inherit; cursor: pointer; border: 0; background: none; col
 
 .eyebrow {
   display: inline-flex; align-items: center; gap: 10px;
-  font-family: "JetBrains Mono", monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 11px; font-weight: 500;
   letter-spacing: 0.12em; text-transform: uppercase;
   color: var(--fg3);
@@ -77,7 +78,7 @@ button { font-family: inherit; cursor: pointer; border: 0; background: none; col
   color: var(--ink);
 }
 .display .accent { color: var(--accent); }
-.display .italic { font-style: italic; font-weight: 500; font-family: "Instrument Serif", serif; letter-spacing: -0.02em; }
+.display .italic { font-style: italic; font-weight: 500; font-family: var(--font-serif), serif; letter-spacing: -0.02em; }
 
 h1.display { font-size: clamp(48px, 7.5vw, 104px); }
 h2.display { font-size: clamp(40px, 5.5vw, 76px); }
@@ -111,7 +112,7 @@ h3.display { font-size: clamp(28px, 3vw, 40px); letter-spacing: -0.02em; line-he
   display: inline-flex; align-items: center; gap: 6px;
   padding: 5px 10px;
   border-radius: 6px;
-  font-family: "JetBrains Mono", monospace;
+  font-family: var(--font-mono), monospace;
   font-size: 11px; font-weight: 500;
   letter-spacing: 0.02em;
   background: var(--bg-blue);

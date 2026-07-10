@@ -66,7 +66,7 @@ export default function Hero() {
           right: 32,
           display: "flex",
           justifyContent: "space-between",
-          fontFamily: "JetBrains Mono, monospace",
+          fontFamily: "var(--font-mono), monospace",
           fontSize: 11,
           color: "rgba(255,255,255,.4)",
         }}
@@ -226,7 +226,7 @@ export default function Hero() {
           bottom: 24,
           left: "50%",
           transform: "translateX(-50%)",
-          fontFamily: "JetBrains Mono, monospace",
+          fontFamily: "var(--font-mono), monospace",
           fontSize: 10,
           color: "rgba(255,255,255,.4)",
           letterSpacing: ".2em",
@@ -419,7 +419,7 @@ function LiveProductMock({ rotatorIdx }: { rotatorIdx: number }) {
                 padding: 12,
                 fontSize: 11,
                 lineHeight: 1.65,
-                fontFamily: "JetBrains Mono, monospace",
+                fontFamily: "var(--font-mono), monospace",
               }}
             >
               <div style={{ color: "rgba(255,255,255,.4)" }}>

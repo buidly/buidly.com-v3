@@ -285,7 +285,7 @@ export default function Services() {
                           fontSize: 12,
                           fontWeight: 500,
                           color: "var(--ink)",
-                          fontFamily: "JetBrains Mono, monospace",
+                          fontFamily: "var(--font-mono), monospace",
                         }}
                       >
                         {t}

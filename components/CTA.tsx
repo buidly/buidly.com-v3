@@ -162,7 +162,7 @@ export function CTA() {
                   gap: 6,
                   fontSize: 11,
                   color: "var(--blue-bright)",
-                  fontFamily: "JetBrains Mono, monospace",
+                  fontFamily: "var(--font-mono), monospace",
                 }}
               >
                 <span

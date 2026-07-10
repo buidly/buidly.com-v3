@@ -75,7 +75,7 @@ export default function Tweaks() {
         borderRadius: 14,
         boxShadow: "0 30px 60px -15px rgba(10,41,87,.3), 0 0 0 1px rgba(10,41,87,.1)",
         padding: 20,
-        fontFamily: "Inter, sans-serif",
+        fontFamily: "var(--font-inter), sans-serif",
       }}
     >
       <div
