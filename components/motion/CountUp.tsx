@@ -2,6 +2,8 @@
 
 import { useEffect, useRef, useState } from "react";
 
+// Note: comma-containing values ("1,200", "3,5×") are not supported — use
+// plain "." decimals and unseparated integers, as all current metrics do.
 function parseValue(value: string) {
   const m = value.match(/^([^0-9]*)([0-9]+(?:[.,][0-9]+)?)(.*)$/);
   if (!m) return null;

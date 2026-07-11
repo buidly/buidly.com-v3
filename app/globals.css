@@ -244,6 +244,7 @@ body[data-density="spacious"] { --density: 1.15; }
 .hero-stagger > *:nth-child(4) { animation-delay: .29s; }
 .hero-stagger > *:nth-child(5) { animation-delay: .37s; }
 .hero-stagger > *:nth-child(6) { animation-delay: .45s; }
+.hero-stagger > *:nth-child(n+7) { animation-delay: .5s; }
 
 /* Card hover lift (used on /work index cards) */
 .hover-lift { transition: transform .3s var(--ease), box-shadow .3s var(--ease); }
